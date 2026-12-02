@@ -206,7 +206,7 @@ Every string a player sees goes through a lookup table, so DelveGuide can show y
 ## 📋 Requirements
 
 - **No dependencies required** — works out of the box
-- Compatible with **World of Warcraft: Midnight** — current through **Patch 12.1.5** (Interface 120105; also loads on 120000 / 120001 / 120005 / 120100)
+- Compatible with **World of Warcraft: Midnight** — current through **Patch 12.1.7** (Interface 120107; also loads on 120000 / 120001 / 120005 / 120100 / 120105)
 - TomTom is **optionally supported** for waypoint pins
 
 ---

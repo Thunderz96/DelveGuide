@@ -754,6 +754,13 @@ DelveGuideData.gradeColors = {
 -- ============================================================
 DelveGuideData.changelog = {
     {
+        version = "2.0.1",
+        date    = "2026-12-01",
+        entries = {
+            "Marked compatible with patch 12.1.7. Nothing else changed.",
+        }
+    },
+    {
         version = "2.0.0",
         date    = "2026-10-13",
         entries = {

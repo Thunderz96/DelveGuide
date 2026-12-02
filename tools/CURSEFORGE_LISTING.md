@@ -90,7 +90,7 @@ Contributors are credited on the Settings tab.
 
 ### Requirements
 
-No dependencies. Interface 120105 (12.1.5), also loads on 12.1.0. TomTom optional.
+No dependencies. Interface 120107 (12.1.7), also loads on 12.1.5 and 12.1.0. TomTom optional.
 
 `/dg` opens the window · `/dg help` lists every command · `/dg findpoi <text>` hunts a missing
 delve pin on the map.
